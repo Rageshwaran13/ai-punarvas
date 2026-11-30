@@ -12,9 +12,18 @@ AI-Punarvas is a full-stack, AI-assisted rehabilitation management system that i
 
 ---
 
-## 📸 Screenshot
+## 📸 Screenshots
 
-> *(Screenshot coming soon — run the app locally and navigate to [http://localhost](http://localhost))*
+### 🏠 Dashboard — Disaster Command & Relocation Overview
+![Dashboard](docs/screenshots/dashboard.png)
+
+### 🗺️ Red Zones Explorer — Geohazard Red Zones
+![Red Zones](docs/screenshots/red-zones.png)
+
+### ✅ Two-Gate Relocation Planning & Approval
+![Relocation Planning](docs/screenshots/relocation-planning.png)
+
+> **Note:** Screenshots show the live app. Run locally at **[http://localhost](http://localhost)**.
 
 ---
 
